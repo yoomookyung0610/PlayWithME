@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "feed": "홈",
+    "create": "만들기",
+    "friends": "친구",
+    "notifications": "알림",
+    "my": "내 활동"
+  },
+  "feed": {
+    "title": "지금 뭐해?",
+    "subtitle": "같이 놀 사람 찾기",
+    "all": "전체",
+    "offline": "오프라인",
+    "online": "온라인",
+    "study": "스터디",
+    "other": "기타",
+    "empty": "아직 모집 중인 활동이 없어요",
+    "emptyHint": "첫 번째로 활동을 만들어보세요!"
+  },
+  "activity": {
+    "participants": "명 참가",
+    "maxParticipants": "최대",
+    "join": "참가 신청",
+    "joined": "참가 중",
+    "pending": "신청 완료",
+    "autoJoin": "자동 참가",
+    "approvalRequired": "승인 필요",
+    "public": "전체 공개",
+    "friendsOnly": "친구만",
+    "closeFriendsOnly": "친한친구만",
+    "open": "모집 중",
+    "closed": "마감",
+    "done": "종료",
+    "location": "장소",
+    "date": "날짜",
+    "host": "주최자",
+    "description": "소개",
+    "loginRequired": "로그인이 필요해요"
+  },
+  "create": {
+    "title": "활동 만들기",
+    "activityTitle": "활동 제목",
+    "titlePlaceholder": "어떤 활동인지 알려주세요",
+    "category": "카테고리",
+    "description": "활동 소개",
+    "descriptionPlaceholder": "활동에 대해 자세히 알려주세요",
+    "location": "장소",
+    "locationPlaceholder": "만날 장소를 입력해주세요",
+    "date": "날짜 & 시간",
+    "maxParticipants": "최대 인원",
+    "visibility": "공개 범위",
+    "joinType": "참가 방식",
+    "submit": "활동 만들기",
+    "success": "활동이 만들어졌어요!"
+  },
+  "login": {
+    "title": "놀자고",
+    "subtitle": "같이 놀 사람, 여기서 찾아요",
+    "kakaoLogin": "카카오로 시작하기",
+    "terms": "로그인 시 서비스 이용약관에 동의합니다"
+  },
+  "friends": {
+    "title": "친구",
+    "search": "아이디로 친구 찾기",
+    "searchPlaceholder": "아이디를 입력하세요 (예: junho_k)",
+    "myFriends": "내 친구",
+    "closeFriends": "친한 친구",
+    "requests": "친구 신청",
+    "kakaoSync": "카카오 친구 동기화",
+    "syncDesc": "카카오톡 친구 중 Play With Me 가입자를 자동으로 추가해요",
+    "sync": "동기화하기",
+    "addFriend": "친구 추가",
+    "empty": "아직 친구가 없어요"
+  },
+  "my": {
+    "title": "내 활동",
+    "hosting": "내가 만든",
+    "joined": "참가 중",
+    "pending": "신청 중",
+    "empty": "활동이 없어요"
+  },
+  "notifications": {
+    "title": "알림",
+    "empty": "새로운 알림이 없어요"
+  },
+  "settings": {
+    "title": "설정",
+    "theme": "테마",
+    "light": "라이트",
+    "dark": "다크",
+    "system": "시스템",
+    "language": "언어",
+    "korean": "한국어",
+    "english": "English",
+    "account": "계정",
+    "profile": "프로필 편집",
+    "logout": "로그아웃"
+  },
+  "common": {
+    "back": "뒤로",
+    "save": "저장",
+    "cancel": "취소",
+    "confirm": "확인",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했어요",
+    "people": "명"
+  }
+}

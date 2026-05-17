@@ -1,0 +1,108 @@
+{
+  "nav": {
+    "feed": "Home",
+    "create": "Create",
+    "friends": "Friends",
+    "notifications": "Alerts",
+    "my": "My"
+  },
+  "feed": {
+    "title": "What's up?",
+    "subtitle": "Find someone to hang out with",
+    "all": "All",
+    "offline": "Offline",
+    "online": "Online",
+    "study": "Study",
+    "other": "Other",
+    "empty": "No activities right now",
+    "emptyHint": "Be the first to create one!"
+  },
+  "activity": {
+    "participants": "joined",
+    "maxParticipants": "max",
+    "join": "Join",
+    "joined": "Joined",
+    "pending": "Pending",
+    "autoJoin": "Auto Join",
+    "approvalRequired": "Approval Required",
+    "public": "Public",
+    "friendsOnly": "Friends Only",
+    "closeFriendsOnly": "Close Friends",
+    "open": "Open",
+    "closed": "Closed",
+    "done": "Done",
+    "location": "Location",
+    "date": "Date",
+    "host": "Host",
+    "description": "About",
+    "loginRequired": "Login required"
+  },
+  "create": {
+    "title": "Create Activity",
+    "activityTitle": "Title",
+    "titlePlaceholder": "What are you doing?",
+    "category": "Category",
+    "description": "Description",
+    "descriptionPlaceholder": "Tell us more about this activity",
+    "location": "Location",
+    "locationPlaceholder": "Where will you meet?",
+    "date": "Date & Time",
+    "maxParticipants": "Max Participants",
+    "visibility": "Visibility",
+    "joinType": "Join Type",
+    "submit": "Create Activity",
+    "success": "Activity created!"
+  },
+  "login": {
+    "title": "놀자고",
+    "subtitle": "Find someone to hang out with",
+    "kakaoLogin": "Continue with Kakao",
+    "terms": "By signing in, you agree to our Terms of Service"
+  },
+  "friends": {
+    "title": "Friends",
+    "search": "Find by username",
+    "searchPlaceholder": "Enter username (e.g. junho_k)",
+    "myFriends": "My Friends",
+    "closeFriends": "Close Friends",
+    "requests": "Friend Requests",
+    "kakaoSync": "Sync Kakao Friends",
+    "syncDesc": "Auto-add Play With Me users from your Kakao contacts",
+    "sync": "Sync Now",
+    "addFriend": "Add Friend",
+    "empty": "No friends yet"
+  },
+  "my": {
+    "title": "My Activities",
+    "hosting": "Hosting",
+    "joined": "Joined",
+    "pending": "Pending",
+    "empty": "No activities yet"
+  },
+  "notifications": {
+    "title": "Notifications",
+    "empty": "No new notifications"
+  },
+  "settings": {
+    "title": "Settings",
+    "theme": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "language": "Language",
+    "korean": "한국어",
+    "english": "English",
+    "account": "Account",
+    "profile": "Edit Profile",
+    "logout": "Log out"
+  },
+  "common": {
+    "back": "Back",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "people": "people"
+  }
+}
